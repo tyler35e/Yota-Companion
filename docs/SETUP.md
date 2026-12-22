@@ -1,17 +1,15 @@
-# Set up Yota Companion
+# Set up Yota Companion on Android
 
-You can create a garage and use maintenance, fuel logs and manual search without a scanner. For live readings, check [scanner compatibility](SCANNERS.md) first.
+You can log service, record fuel purchases and search repair topics without a scanner. For live data, check [scanner compatibility](SCANNERS.md) before buying an adapter.
 
-## 1. Install the Android owner beta
+## Install or update
 
-1. Use Android 9 or newer and update Android System WebView. On the [Releases page](https://github.com/tyler35e/yota-companion-releases/releases), open a published owner beta and expand **Assets**.
-2. Download **Yota-Companion-Owner-Beta.apk**. If no release is listed, the beta is still private. The source ZIP is documentation only.
-3. Open the APK in Files and review the Android installation prompt. Use a device that permits this installation. You can revoke the installer’s permission after installing.
-4. Launch **Yota Companion Beta**. The setup guide is available here and later from the gear button.
+1. Use Android 9 or newer with a current Android System WebView. If updating, [back up your garage](#back-up-or-restore) first.
+2. Open [Releases](https://github.com/tyler35e/yota-companion-releases/releases) and expand **Assets** on a published owner beta. Download **Yota-Companion-Owner-Beta.apk**.
+3. Open the APK in Files and review the Android installation prompt. Use a device that permits this installation. For updates, keep your existing beta installed and install over it.
+4. Launch **Yota Companion Beta**. The in-app **Setup guide** is available on the vehicle selection screen and later in **Vehicle settings**.
 
-**Updating an existing beta?** Use **Garage → Back up all** first. Install the new APK over the current beta to keep your garage. The personal build has separate storage. Use a backup to transfer records between builds.
-
-## 2. Add your vehicle
+## Add your vehicle
 
 <img src="setup.png" alt="Choose vehicle, year, drivetrain and factory paint" width="300">
 
@@ -32,7 +30,7 @@ Choose **Toyota Tacoma** and select the year. Choose **Body** first, then **Driv
 
 <img src="tacoma.png" alt="2009 Tacoma X-Runner with a 4.0L V6 and Speedway Blue paint selected" width="300">
 
-## 3. Connect a scanner while parked
+## Connect a scanner while parked
 
 Park outdoors on level ground, secure the vehicle and set the parking brake. Use Park for an automatic or Neutral for a manual during the stationary check. With the engine off, plug the scanner into the diagnostic socket, typically under the driver’s side of the dash. Turn the ignition on. Close other scanner apps.
 
@@ -40,20 +38,29 @@ Park outdoors on level ground, secure the vehicle and set the parking brake. Use
 
 1. Tap **Bluetooth** on the dashboard. Select **Bluetooth Classic · Paired** for a serial adapter already paired in Android settings, or **Bluetooth LE · Nearby** for a low-energy adapter.
 2. Tap **Manual connection**, grant the requested Bluetooth permissions and select your own adapter. Only choose a device you can identify. Older Android versions may require location permission for BLE discovery.
-3. Keep the app open. Check the active vehicle. If VIN reading stalls, confirm the vehicle manually, turn off **Read VIN** and reconnect.
+3. Keep the app open. Check the active vehicle. If VIN reading stalls, confirm the vehicle manually, uncheck **Read VIN and check active vehicle** and reconnect.
 4. Check **Diagnostics → Adapter check** for the connection type, protocol and responding sensors. Run **Scan ECU** to read codes. Dashes mean the value is unavailable. Zero speed and RPM are expected while parked with the engine off.
 5. Tap **Disconnect** when done. Leave codes intact while testing. Do not operate the app while driving.
 
-## 4. Make the app useful without a scanner
+## Service and fuel logs
 
-- **Maintenance** records service mileage, costs, photos and parts. Check your reminders against the maintenance guide for your engine and driving conditions. The gear button shows the schedule for your profile.
-- **Trips** records fill-ups. Log successive full tanks to calculate MPG.
-- **Manuals** searches local topics by part or code. Try **P0420**. Online procedures require a connection. Use the correct official Toyota Technical Information System (TIS) edition when verifying repairs. Subscription may be required.
-- **Manuals → Downloads → Import PDF or manual ZIP** accepts PDFs and supported vehicle ZIPs you have permission to use. Imported PDFs are visible across profiles. Confirm the exact model and year before using a document. Try reopening it offline.
-- **Garage → Back up all** exports local records. Keep this file private. Manuals and recordings need separate handling.
+- **Maintenance → Log service** records mileage, costs, photos and parts. Check reminders against the maintenance guide for your engine and driving conditions.
+- **Trips → Fuel log** calculates MPG between full tanks. Record each fill-up, including partial fills.
 
-## 5. Stay current
+## Manuals and offline access
 
-Open **Vehicle settings → App updates**. Daily GitHub checks are on by default. Use **Enable Android alerts** if you want system notifications. With alerts off, a newer version still appears in the app when daily checks are enabled. **Check now** works on demand. An update opens the GitHub release for review. Installation is always your choice.
+Search **Manuals** by part or code, such as **P0420**. Topic indexes work offline for supported profiles. Results marked **Online** require a connection. Check the vehicle and engine before using a procedure. Official information is available through [Toyota TIS](https://techinfo.toyota.com/), which may require a subscription.
 
-See [scanner troubleshooting](SCANNERS.md), [the parked test checklist](TESTING.md) and [privacy details](PRIVACY.md).
+For offline procedures, use **Manuals → Downloads → Import PDF or manual ZIP** with documents you have permission to store. PDFs appear across profiles. A supported repair ZIP must match the selected edition. Reopen the document offline to confirm it was saved.
+
+## Back up or restore
+
+**Garage → Back up all** saves a private JSON file. If photos make the backup too large, the app offers to omit them. Keep separate copies of manuals, recordings and any omitted photos.
+
+Choose **Restore backup** on first launch or **Garage → Restore** later. Review the file before confirming. Restoring into an existing garage adds separate copies of the vehicles. Repeated restores can create duplicates.
+
+## Updates
+
+Open **Vehicle settings → App updates**. Use **Check now** for a manual check. **Check GitHub daily** controls automatic checks. Choose **Enable Android alerts** for system notifications. The app opens the release page for review and leaves installation to you.
+
+[Scanner troubleshooting](SCANNERS.md#troubleshooting) · [Parked test checklist](TESTING.md) · [Privacy](PRIVACY.md)

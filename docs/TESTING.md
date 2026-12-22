@@ -1,13 +1,22 @@
-# Parked test checklist
+# Android owner beta test checklist
 
-Complete [setup](SETUP.md) and verify the active vehicle while parked. Keep codes intact. You can complete the first three checks without a scanner.
+Use the [setup guide](SETUP.md) for instructions. Keep the vehicle parked for scanner checks and leave trouble codes intact.
 
-- [ ] Reopen the app. Check vehicle, paint, odometer and garage history.
-- [ ] Search Manuals for a part and a trouble code. Check the displayed edition.
-- [ ] Open Vehicle settings. Test Check now and the daily update toggle. Try the support link without paying.
-- [ ] Connect to the intended scanner. Check Diagnostics → Adapter check for the transport, vehicle protocol and sensor replies.
-- [ ] Read stored and pending codes. Confirm Clear codes is disabled when using BLE.
-- [ ] Disconnect and reconnect. Check that disconnected readings do not appear as live data.
-- [ ] Back up the garage privately before installing another build.
+## Without a scanner
 
-For feedback, [open an issue](https://github.com/tyler35e/yota-companion-releases/issues). Include app and Android versions, phone, scanner model and firmware, Classic or BLE, vehicle year and model, steps and the message displayed. Omit VIN, addresses, receipts and full backups.
+- [ ] Reopen the app and confirm the saved vehicle, paint, odometer and service history.
+- [ ] Search **Manuals** for a part and a trouble code. Confirm the edition matches the selected vehicle.
+- [ ] Confirm **Check now** displays a result and the daily check setting survives a restart.
+- [ ] Save a garage backup privately and confirm the file exists.
+
+## With a scanner
+
+- [ ] Confirm the transport, protocol and sensor responses in **Diagnostics → Adapter check**.
+- [ ] Read stored and pending codes. On BLE, check that **Clear codes** is disabled.
+- [ ] Disconnect and confirm readings stop appearing as live data. Reconnect and verify the active vehicle.
+
+## Feedback
+
+[Open an issue](https://github.com/tyler35e/yota-companion-releases/issues) with the app version, Android version, phone model, vehicle year and model, steps and error text. For scanner issues include the adapter model, firmware if known, and Classic or BLE. Omit VINs, addresses, receipts and backups.
+
+[Scanner troubleshooting](SCANNERS.md#troubleshooting) · [Privacy](PRIVACY.md)
