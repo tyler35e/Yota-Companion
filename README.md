@@ -8,7 +8,7 @@ Track maintenance and fuel economy, search repair topics and read OBD-II data fo
 
 ## Availability
 
-- **Android 9 or newer** — Look for the signed owner beta APK under [Releases](https://github.com/tyler35e/yota-companion-releases/releases). An empty list means no build has been published. GitHub’s automatic source archives contain the guides and repository files only.
+- **Android 9 or newer** — Look for the signed owner beta APK under [Releases](https://github.com/tyler35e/Yota-Companion/releases). If you installed 2.2-beta, [update manually once](docs/SETUP.md#install-or-update) to restore update checks. GitHub’s automatic source archives contain the guides and repository files only.
 - **iPhone** — In development. No iPhone download is available.
 
 The app includes searchable repair indexes. Full factory manuals are excluded. You can [import compatible documents](docs/SETUP.md#manuals-and-offline-access) you have permission to use.
@@ -27,6 +27,6 @@ Other gasoline OBD-II vehicles can use the generic profile. Sensor availability 
 
 ## Support
 
-[Report an issue](https://github.com/tyler35e/yota-companion-releases/issues) with the [testing details](docs/TESTING.md#feedback). All app features are free. You can [buy me a coffee](https://buymeacoffee.com/tyler15e) to support development.
+[Report an issue](https://github.com/tyler35e/Yota-Companion/issues) with the [testing details](docs/TESTING.md#feedback). All app features are free. You can [buy me a coffee](https://buymeacoffee.com/tyler15e) to support development.
 
 Yota Companion is an independent owner project with no affiliation to Toyota or Lexus.

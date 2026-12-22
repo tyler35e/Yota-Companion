@@ -17,6 +17,6 @@ Use the [setup guide](SETUP.md) for instructions. Keep the vehicle parked for sc
 
 ## Feedback
 
-[Open an issue](https://github.com/tyler35e/yota-companion-releases/issues) with the app version, Android version, phone model, vehicle year and model, steps and error text. For scanner issues include the adapter model, firmware if known, and Classic or BLE. Omit VINs, addresses, receipts and backups.
+[Open an issue](https://github.com/tyler35e/Yota-Companion/issues) with the app version, Android version, phone model, vehicle year and model, steps and error text. For scanner issues include the adapter model, firmware if known, and Classic or BLE. Omit VINs, addresses, receipts and backups.
 
 [Scanner troubleshooting](SCANNERS.md#troubleshooting) · [Privacy](PRIVACY.md)

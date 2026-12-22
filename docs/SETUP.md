@@ -4,8 +4,10 @@ You can log service, record fuel purchases and search repair topics without a sc
 
 ## Install or update
 
+**Upgrading from 2.2-beta?** Install [2.2.1-beta](https://github.com/tyler35e/Yota-Companion/releases/tag/v2.2.1-beta) or a newer owner beta manually once. The previous build cannot follow the GitHub repository rename. After installation, open **Vehicle settings → App updates → Check now**.
+
 1. Use Android 9 or newer with a current Android System WebView. If updating, [back up your garage](#back-up-or-restore) first.
-2. Open [Releases](https://github.com/tyler35e/yota-companion-releases/releases) and expand **Assets** on a published owner beta. Download **Yota-Companion-Owner-Beta.apk**.
+2. Open [Releases](https://github.com/tyler35e/Yota-Companion/releases) and expand **Assets** on a published owner beta. Download **Yota-Companion-Owner-Beta.apk**.
 3. Open the APK in Files and review the Android installation prompt. Use a device that permits this installation. For updates, keep your existing beta installed and install over it.
 4. Launch **Yota Companion Beta**. The in-app **Setup guide** is available on the vehicle selection screen and later in **Vehicle settings**.
 
