@@ -8,12 +8,16 @@ Use the [setup guide](SETUP.md) for instructions. Keep the vehicle parked for sc
 - [ ] Search **Manuals** for a part and a trouble code. Confirm the edition matches the selected vehicle.
 - [ ] Confirm **Check now** displays a result and the daily check setting survives a restart.
 - [ ] Save a garage backup privately and confirm the file exists.
+- [ ] If your photos make the backup larger than 16 MB, save every file the app lists. Restore them together into a test garage and confirm the photos.
+- [ ] For a profile added in 2.3, check the engine, tank size and paint against the vehicle. Compare two or three **Maintenance** intervals with your maintenance guide.
+- [ ] Open **Diagnostics → Known issues**. Open one entry labeled **Toyota or NHTSA document** and one marked **Owner reports**, and tap **Source** on each.
 
 ## With a scanner
 
 - [ ] Confirm the transport, protocol and sensor responses in **Diagnostics → Adapter check**.
 - [ ] Read stored and pending codes. On BLE, check that **Clear codes** is disabled.
 - [ ] Disconnect and confirm readings stop appearing as live data. Reconnect and verify the active vehicle.
+- [ ] On a hybrid, confirm codes and readiness can be read. Automatic trips and air-flow MPG are off for hybrids.
 
 ## Feedback
 

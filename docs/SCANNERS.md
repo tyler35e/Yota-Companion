@@ -2,7 +2,7 @@
 
 Choose an ELM327-compatible scanner that supports your vehicle’s OBD-II protocol. Check the scanner’s exact hardware revision. A CAN-only adapter will miss older vehicles that use ISO 9141-2 or ISO 14230-4.
 
-**Hardware testing is pending.** These are connection options to try. No scanner model has been verified on a vehicle with this build.
+**Hardware testing is limited.** One scanner has been run on a vehicle with version 2.3: an OBDLink MX+ over Bluetooth Classic recorded automatic trips and read and cleared trouble codes. No other model has been verified. The rest are connection options to try.
 
 | Android connection | How to select it | Features |
 | --- | --- | --- |
@@ -10,6 +10,8 @@ Choose an ELM327-compatible scanner that supports your vehicle’s OBD-II protoc
 | Bluetooth Low Energy (BLE) | Choose **Bluetooth LE · Nearby** and pick the scanner in the app | Read-only manual scans with the app open |
 
 Both modes can request live readings, readiness, codes, VIN and freeze frames where available. BLE cannot clear codes or start automatic trips. Wi-Fi and proprietary scanner protocols are unsupported.
+
+On hybrid profiles, connect manually. The app reads standard engine trouble codes and readiness. It skips automatic trips, air-flow MPG and the idle and charging checks, and it cannot read the traction battery.
 
 ## Adapter examples
 
