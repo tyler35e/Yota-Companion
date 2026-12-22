@@ -35,4 +35,8 @@ Other gasoline OBD-II vehicles can use the generic profile. Sensor availability 
 
 [Report an issue](https://github.com/tyler35e/Yota-Companion/issues) with the [testing details](docs/TESTING.md#feedback). All app features are free. You can [buy me a coffee](https://buymeacoffee.com/tyler15e) to support development.
 
+## Copyright and use
+
+Yota Companion is © 2026 tyler35e. All rights reserved. The app is free for personal use and is not open source. Selling it, republishing it or reusing its parts needs written permission. See the [license](LICENSE).
+
 Yota Companion is an independent owner project with no affiliation to Toyota or Lexus.

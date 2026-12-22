@@ -1,0 +1,44 @@
+Yota Companion
+Copyright © 2026 tyler35e. All rights reserved.
+
+Yota Companion is not open-source software. This notice applies to the app, its source code, its
+guides and the vehicle data files compiled for it.
+
+What you may do
+
+You may download, install and use the app free of charge for personal, non-commercial use, and
+keep copies of it for that purpose.
+
+What needs written permission
+
+- Selling, renting or licensing the app, or charging for access to it.
+- Publishing or distributing the app or any part of it, changed or unchanged, including on an
+  app store or a download site.
+- Using its code, text, design or compiled vehicle data in another app, site or product.
+- Removing or changing this notice.
+
+Name
+
+"Yota Companion" and the app icon identify this project. They may not be used to name or promote
+another app or service.
+
+What this notice does not cover
+
+- Third-party components shipped with the app, which stay under their own licenses. Their license
+  texts ship inside the app, in its assets folder: PDF.js (pdfjs-LICENSE), zip.js (zip-LICENSE),
+  Lucide icons (lucide-LICENSE), the Inter typeface (inter-LICENSE), the Liberation fonts
+  (LICENSE_LIBERATION) and the Foxit fonts used by PDF.js (LICENSE_FOXIT).
+- Toyota and Lexus names, manuals, guides and bulletins, which belong to Toyota Motor Corporation
+  and its affiliates. Yota Companion is an independent owner project with no affiliation to
+  Toyota or Lexus.
+- Public records published by the U.S. National Highway Traffic Safety Administration.
+
+No warranty
+
+The app is provided as is, without warranty of any kind. Repair, maintenance and safety
+information can be incomplete or wrong. Confirm it against an official source before relying
+on it.
+
+Permission requests
+
+Open an issue at https://github.com/tyler35e/Yota-Companion/issues
