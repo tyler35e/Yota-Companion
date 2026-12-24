@@ -6,7 +6,7 @@ You can log service, record fuel purchases and search repair topics without a sc
 
 **Upgrading from 2.2-beta?** Install [2.2.1-beta](https://github.com/tyler35e/Yota-Companion/releases/tag/v2.2.1-beta) or a newer owner beta manually once. The previous build cannot follow the GitHub repository rename. After installation, open **Vehicle settings → App updates → Check now**.
 
-**Updating to 2.3?** Install it over your existing beta. [Back up your garage](#back-up-or-restore) first and keep that file. Version 2.2.1 cannot restore a backup that contains a vehicle profile added in 2.3.
+**Updating to 2.4?** Install it over your existing beta. [Back up your garage](#back-up-or-restore) first and keep that file. Version 2.3.1 cannot restore a backup that contains a vehicle added in 2.4, and version 2.2.1 cannot restore one that contains a vehicle profile added in 2.3.
 
 1. Use Android 9 or newer with a current Android System WebView. If updating, [back up your garage](#back-up-or-restore) first.
 2. Open [Releases](https://github.com/tyler35e/Yota-Companion/releases) and expand **Assets** on a published owner beta. Download **Yota-Companion-Owner-Beta.apk**.
@@ -33,6 +33,14 @@ Choose **Toyota Tacoma** and select the year. Choose **Body** first, then **Driv
 - Open **Manuals** and confirm the engine and drivetrain before using a procedure. Vehicle illustrations represent the cab and generation. Wheel designs, bed lengths and trim details may differ.
 
 <img src="tacoma.png" alt="2009 Tacoma X-Runner with a 4.0L V6 and Speedway Blue paint selected" width="300">
+
+### Trucks added in 2.4
+
+These are the 1996–2002 4Runner, the 1996–98 T100, and the 1996–97 Land Cruiser and LX 450. Choose the model and year, then the remaining options. The T100 asks for **Body** first.
+
+- These trucks have OBD-II but use slower protocols than later trucks. Connecting a scanner can take up to 20 seconds, fewer live readings are available and most do not report a VIN. ABS and airbag codes need a Toyota or Lexus tool. **Diagnostics** shows this note for these trucks.
+- Toyota lists no maintenance guide for 1996 or 1997. Those years follow the 1998 guide, and the Maintenance page says so.
+- Grade names and some engine and cab pairings come from repair manual folders and third-party listings. Confirm the cab, grade, engine and paint on the truck. The Land Cruiser and LX 450 tank size (25.1 gallons) is an estimate: check the owner's manual.
 
 ### Profiles added in 2.3
 

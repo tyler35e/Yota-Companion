@@ -1,6 +1,6 @@
-# Yota Companion 2.3 · U.S. coverage
+# Yota Companion 2.4 · U.S. coverage
 
-Version 2.3 adds 134 model-year entries across 17 profiles. There are 196 entries in total, counting LX 600 and LX 700h separately in 2025 and 2026. These counts describe setup choices. Scanner support depends on the vehicle and adapter.
+Version 2.4 adds four older trucks with 14 model-year entries (see [Profiles added in 2.4](#profiles-added-in-24)) and brings the seven older profiles up to the 2.3 standard (see [Older profiles](#older-profiles)). Version 2.3 added 134 model-year entries across 17 profiles. There are 210 entries in total, counting LX 600 and LX 700h separately in 2025 and 2026. These counts describe setup choices. Scanner support depends on the vehicle and adapter.
 
 Open **Garage → Add vehicle**, then select the entry that contains the model year. For a 2026 Tacoma hybrid, choose Double Cab and 4WD to reveal the hybrid engine. Most new profiles accept an optional trim label. Confirm the actual configuration on the vehicle.
 
@@ -53,10 +53,93 @@ Open **Garage → Add vehicle**, then select the entry that contains the model y
 - Each owner report links where its reports can be read: NHTSA's page for a model year it covers, under Complaints, or the forum thread. The 9 forum links were read in December 2026. The 36 NHTSA page links use the model names in NHTSA's vehicle list. NHTSA's site turns away automated requests, so those pages were not opened for this review.
 - Left out: audio and navigation complaints, rodent damage to wiring, and anything below those counts.
 
+## Older profiles
+
+The seven profiles from before 2.3 are the 2001–07 Sequoia, 2000–06 Tundra, 1996–2009 Tacoma, 2003–09 4Runner, 2003–09 GX 470, 1998–2007 Land Cruiser and 1998–2007 LX 470.
+
+**Maintenance intervals** come from the Toyota or Lexus guide for each model year where Toyota's publications service lists one, and the Maintenance page links it. Up to 2003, and in 2005, Toyota printed one guide for all its models, so those years link the shared edition. Time limits before 2004 are the guides' own.
+
+- The guides add propeller shaft lubrication every 15,000 miles on 4WD trucks, brake fluid on the GX 470 and LX 470, cabin filters where the model's guide lists them (Tacoma 2007–09, 4Runner 2008–09, GX 470 2008–09, LX 470 1998), and the 1998 LX 470 and 1999 Land Cruiser spark plug intervals.
+- Toyota lists no guide for the 1996 and 1997 Tacoma. Those years follow the 1998 guide, and the Maintenance page says so.
+- Lexus lists GX 470 guides for 2005 and 2008 and LX 470 guides for 1998 and 2005 only. Other years take the Lexus items from the nearest Lexus edition and the rest from the Toyota guide for the same engine and year.
+- The Sequoia keeps its schedule from the manuals and guides bundled with the app. Propeller shaft lubrication was added for 4WD.
+
+**Known issues** has 225 entries across the seven older profiles, counting the list the Land Cruiser and LX 470 share once for each. 184 were written from documents: NHTSA recall records, the bulletins, campaigns, warranty programs and customer support programs Toyota and Lexus filed with NHTSA, NHTSA's 2022 decision on the 4Runner frame petition, Toyota maintenance guides for timing belt intervals, and Toyota's notice for recall 14V-604. 26 come from the factory repair manuals and 15 are owner reports. Before this review the seven profiles had 79 entries: 36 from documents, 37 from repair manuals and 6 owner reports.
+
+- The rules are the ones above for the 2.3 profiles. Included: safety recalls on the vehicle as built, Toyota's own accessory recalls (each labeled with the accessory it needs), service campaigns, warranty extensions such as the frame and Takata programs, customer support programs, and bulletins that name a symptom or trouble code.
+- Left out from what NHTSA lists for these vehicles: recalls whose only remedy is a corrected label or placard (03V-031, 09V-223 and 14V-475), recalls by regional distributors (01V-186, 02V-129, 02V-339, 10V-035, 10V-036, 13V-014, 14V-743 and 16V-396), recalls of other makers' equipment, including Tenneco's 22E-002 on aftermarket ball joints, a corrected owner's manual (98V-188), and 04V-214, seat belts replaced before any truck was sold. Trim noises and bulletins that only give an installation or repair procedure are left out too.
+- Many bulletins from before 2008 have an NHTSA summary and no document. 147 of those summaries are linked, and the entries say that NHTSA holds only the summary. Six recalls with no document link NHTSA's recall record.
+- All 251 links on document and repair-manual entries opened in December 2026: the 147 bulletin summaries, 6 recall records, 75 recall and bulletin documents at NHTSA, the Federal Register notice, 6 Toyota documents and 16 repair-manual pages.
+
+**Owner reports** for these profiles follow the rule above. All 15 rest on complaints owners filed with NHTSA. About 15,500 complaints on file for these profiles were searched in December 2026. The GX 470, Land Cruiser and LX 470 each have fewer than 500 complaints on file, so 5 complaints are enough for those.
+
+- Four earlier owner entries were removed because they did not meet the rule: the Sequoia cracked exhaust manifold (4 NHTSA complaints, and its link was a single report on a complaint site), the GX 470 radiator (2 complaints, and the forum thread it linked does not mention the radiator), and the Land Cruiser and LX 470 heater hose tees, steering rack and front differential (a general forum thread with two posts on the tees).
+- Ball joints were checked on every profile in December 2026. The Sequoia, Tundra and Tacoma recall entries cover 2002–07, 2002–06 and 2001–04. Owner reports cover the years before them: 14 complaints for the 2001 Sequoia, about 60 for the 2000–01 Tundra and 22 for the 1996–2000 Tacoma describe a front ball joint breaking or separating. Lexus bulletin 012-02 gives a ball joint inspection method for the 1998–2003 LX 470. Nothing else qualified: no recall, bulletin or program names ball joints for the 4Runner, GX 470 or Land Cruiser, and complaints describing a failed joint number 3 for the 2003–09 4Runner, 1 for the Land Cruiser, none for the GX 470 or LX 470, and 2 to 4 for the 2005–09 Tacoma.
+- Complaints about Tundra spare tires, leaf springs and brake vibration, and about rust at the 4Runner radiator support, are covered by the frame and brake documents, so they have no owner entries.
+- The 15 NHTSA page links use the model names in NHTSA's vehicle list: LAND CRUISER for 1998–2001 and LANDCRUISER for 2002–07. Those pages were not opened, for the reason given above.
+
+**Not checked**
+
+- Most Lexus guide addresses for the GX 470 and LX 470 refused automated requests. Only the years Toyota's service lists were confirmed, so other Lexus editions may exist.
+- Complaints were found by keyword and counted when a part was named or replaced. A sample of each group was read, not every complaint.
+- The 26 repair-manual entries were kept from earlier versions and were not checked against the manuals again.
+
+## Profiles added in 2.4
+
+Version 2.4 adds four older trucks: the 1996–2002 4Runner, the 1996–98 T100, and the 1996–97 Land Cruiser (80 series) and LX 450. They appear in the **Vehicle** list on first launch and under **Garage → Add vehicle**.
+
+| Profile | Years | Choices | Tank |
+| --- | --- | --- | --- |
+| Toyota 4Runner | 1996–2002 | Grade, 2WD or 4WD. The 2.7L I4 (3RZ-FE) on the base truck through 2000, otherwise the 3.4L V6 (5VZ-FE) | 18.5 gal |
+| Toyota T100 | 1996–1998 | Regular Cab (one grade) or Xtracab (DX or SR5), 2WD or 4WD. The 2.7L I4 on the 2WD Regular Cab only, otherwise the 3.4L V6 | 24.0 gal |
+| Toyota Land Cruiser | 1996–1997 | 4.5L I6 (1FZ-FE), full-time 4WD | 25.1 gal |
+| Lexus LX 450 | 1996–1997 | 4.5L I6 (1FZ-FE), full-time 4WD | 25.1 gal |
+
+- Engines, drives, cabs and grades follow the factory repair manual folders on [Operation CHARM](https://charm.li/), which has a folder for every choice the app offers. Grade names come from third-party listings, as for the other 4Runners and the Tundra. 57 repair manual folders were added for these trucks.
+- The engine pairings were checked in December 2026 against those folders and EPA's [test car lists](https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy) for 1996–2002, which give engine, drive and transmission but not cab or grade. EPA lists the T100 2.7L in 2WD only, with a 5-speed manual or 4-speed automatic, and the V6 in both drives with either transmission. The 1997–98 manual folders put the 2.7L on the Regular Cab only, and third-party listings say the 1996 Xtracab was V6-only. The 4Runner 2.7L came in 2WD and 4WD through 2000 on the grade below SR5, and the 2001–02 4Runner had the V6 with the automatic only. EPA's fuel economy site was down for maintenance during this check.
+- The T100 Xtracab grades are DX and SR5. The manual folders split Extra Cab and SR5 Extra Cab, Toyota's VIN grade code in NHTSA's decoder names the lower grade Deluxe, and third-party listings call it DX. There was no Limited.
+- The 4Runner and T100 tank sizes are the capacity pages of the 1999 4Runner and 1997 T100 repair manuals. The Land Cruiser and LX 450 manuals give no capacity, so their 25.1 gallons is from third-party listings. Check it against the owner's manual.
+- Every truck from 1996 has OBD-II, and the Diagnostics page says so for these four profiles. They use slower protocols than CAN trucks, such as ISO 9141-2, so connecting can take up to 20 seconds, fewer live readings are reported and most do not return a VIN. ABS and airbag codes need a Toyota or Lexus tool. The app's protocol detection is automatic, and none of this has been tested on one of these trucks.
+- A VIN confirms the model year only. Toyota VINs from these years have a digit in position 7, so the year letters T to Y read as 1996–2000.
+- Paint follows published ImportArchive paint charts. The artwork is representative: the 4Runner uses the 2003–09 4Runner, the T100 the first-generation Tacoma side view for its cab, and the Land Cruiser and LX 450 the 100-series views.
+
+**Maintenance intervals** use the shared Toyota guides on Toyota's publications service, the same editions as the 1998–2003 Tacoma.
+
+- 4Runner: the 1998, 1999, 2000, 2001 and 2002 guides each list the 4Runner. Toyota lists no 1996 or 1997 guide, so those years follow the 1998 guide, and the Maintenance page says so.
+- T100: the 1998 guide lists the T100. 1996 and 1997 follow it, and the Maintenance page says so.
+- Land Cruiser: Toyota lists no 1996 or 1997 guide. Both years follow the 1998 guide, which lists the Land Cruiser, and the Maintenance page says so.
+- LX 450: Lexus lists no guide for it. Brake fluid comes from the 1998 LX 470 guide, the nearest Lexus edition, and the rest from the 1998 Toyota guide. The Maintenance page says so.
+- The items are the ones the guides give for these years: oil and tire rotation every 7,500 miles or 6 months, air filter and coolant every 30,000 miles or 24 months, non-platinum spark plugs every 30,000 miles, propeller shaft lubrication on 4WD every 15,000 miles or 12 months, brake fluid on the LX 450, and the timing belt at 90,000 miles on the 3.4L V6 only. The 2.7L I4 and the 4.5L I6 have timing chains. The 1998 guide lists the timing belt only for severe use, and the app says so for that year.
+
+**Known issues** has 58 entries across these four profiles, counting the list the Land Cruiser and LX 450 share once for each: 37 written from documents, 13 from bulletins printed in the factory repair manuals and 8 owner reports.
+
+| Profile | Before | Documents | Repair manuals | Owner reports | Total |
+| --- | --- | --- | --- | --- | --- |
+| 4Runner 1996–2002 | none | 29 | 1 | 4 | 34 |
+| T100 1996–98 | none | 5 | 2 | 3 | 10 |
+| Land Cruiser 1996–97 | none | 1 | 6 | 1 | 8 |
+| LX 450 1996–97 | none | 2 | 4 | 0 | 6 |
+
+- The rules are the ones above. Each recall was checked against NHTSA's list for that model and year, using the names NHTSA gives them: 4RUNNER, T100, LAND CRUISER and LX450.
+- Documents: recalls 02V-021 (1996–98 4Runner rear suspension), 05V-225 (2001–02 4Runner lower ball joints) and 05V-389 (1996–98 4WD T100 steering relay rod), campaigns X01 (1996–97 3.4L V6 head gaskets) and X02 (1999 California 4Runner V6 engine computer connector), NHTSA's 2022 decision on the 4Runner frame petition, which covers the third generation, and the Toyota and Lexus bulletins NHTSA holds that name a symptom or trouble code. 40 of those bulletins have only an NHTSA summary, and the entries say so.
+- NHTSA holds few bulletins for the Land Cruiser and LX 450, so their list mostly uses the Toyota and Lexus bulletins printed in the factory repair manuals: thermostat gasket, delayed Reverse, Reverse chatter, P0116, A/C odor, brake pad click and the LX 450 EVAP codes. The same Reverse bulletins name the 4Runner and T100.
+- Owner reports: front ball joints breaking on the 1996–2000 4Runner (21 complaints, before the recall years), front brake vibration on the 2001–02 4Runner (9), 4Runner rear axle seals leaking onto the brakes (18) and the rear axle housing rusting through (about 45), the T100 clutch pedal bracket and firewall cracking (29), T100 frame rust (44), T100 seat belts that do not retract (14), and fast front brake wear on the Land Cruiser (9).
+- Ball joints and frame rust were checked on all four. The 4Runner has the recall for 2001–02 and an owner report for 1996–2000, and its frame entry is NHTSA's petition decision. The T100 has 44 complaints describing frame rust and none describing a failed ball joint. The Land Cruiser and LX 450 have no complaints describing either.
+- About 2,250 complaints on file for these profiles were searched in December 2026: 1,990 for the 4Runner, 219 for the T100, 32 for the Land Cruiser and 13 for the LX 450. The T100, Land Cruiser and LX 450 each have fewer than 500, so 5 complaints are enough for those. The LX 450 has no owner report: its 3 brake complaints are below that.
+- Left out from what NHTSA lists for these trucks: 96V-098 (a missing sun visor label), 98V-277 (lug nuts fitted by Gulf States Toyota), 96E-001 (an aftermarket cruise control fitted through two regional distributors), and 06E-026, 06E-049 and 09E-012 (other makers' replacement lamps). Bulletins left out give a procedure, part or label without a symptom (towing hitches, publication corrections, pre-delivery service, key programming, flash reprogramming, paint, wiper and seat belt anchor care, the 1997 wheel weight groove, the 1998 rear suspension information that recall 02V-021 replaced, the 2001 rear transmission mount bolts, the 1997 Land Cruiser front pad change, the 1996 Land Cruiser ECM standardization and the all-model sulfur smell and valve cover baffle tips), or describe wind noise or a loose weatherstrip. NHTSA's 2002 preliminary evaluation PE02039 of the T100 clutch bracket has no document, so the owner report names it.
+- Also left out: 4Runner complaints about airbags not deploying in crashes (34), stalling (67 mentions with no common cause; the 1999 reports of running out of fuel are under the fuel gauge bulletin) and seat belts (32, several different failures).
+- All 62 links on document and repair-manual entries opened in December 2026: 40 bulletin summaries and 2 recall records at NHTSA, 6 recall and bulletin documents at NHTSA, the Federal Register notice and 13 repair-manual bulletin pages. The 8 owner report links are NHTSA model-year pages, which turn away automated requests, so they were not opened. The 5 Toyota guides opened.
+
+**Not checked**
+
+- The tank size of the Land Cruiser and LX 450 has no factory source in the app.
+- Complaints were found by keyword and counted when a part was named or replaced. Each group was read, but counts can be off by a few.
+- The 1997–98 T100 Regular Cab 4WD is offered because the factory repair manuals have a folder for it. Third-party listings say the Regular Cab 4WD ended in 1995, and no Toyota document found settles it.
+- The 4Runner grade names were not checked against Toyota documents.
+- No vehicle test was run. A browser check in December 2026 picked each profile in setup, saved a 1996 4Runner and opened its Diagnostics, Maintenance and Known issues pages.
+
 ## Manuals
 
 The added 2007–2012 profiles include 106 searchable topic and code indexes from [Operation CHARM](https://charm.li/). Open an online procedure or import a matching supported archive you have permission to save. The 2013 directories checked lacked complete diagnostic indexes. For 2013–26 use the manufacturer's portal in Manuals and select the model and year. [Toyota](https://www.toyota.com/owners/warranty-owners-manuals) and [Lexus](https://www.lexus.com/manuals) provide owner information. Factory service access through [Toyota TIS](https://techinfo.toyota.com/) requires a subscription.
 
 No full factory manuals are bundled. Import permitted PDFs in Manuals → Downloads for local search. Imported PDFs are shared across the garage. Check the title and edition before using a result.
-
-[Back to setup](SETUP.md)

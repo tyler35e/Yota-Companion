@@ -17,15 +17,16 @@ The app includes searchable repair indexes for model years through 2012. Later y
 
 | Toyota | Model years | Lexus | Model years |
 | --- | --- | --- | --- |
-| Sequoia | 2001–2026 | GX 470 | 2003–2009 |
-| Tundra | 2000–2026 | GX 460 | 2010–2023 |
-| [Tacoma](docs/SETUP.md#tacoma-19962009) | 1996–2026 | GX 550 | 2024–2026 |
-| 4Runner | 2003–2026 | LX 470 | 1998–2007 |
-| Land Cruiser | 1998–2011, 2013–2021, 2024–2026 | LX 570 | 2008–2011, 2013–2021 |
+| Sequoia | 2001–2026 | LX 450 | 1996–1997 |
+| Tundra | 2000–2026 | GX 470 | 2003–2009 |
+| [Tacoma](docs/SETUP.md#tacoma-19962009) | 1996–2026 | GX 460 | 2010–2023 |
+| 4Runner | 1996–2026 | GX 550 | 2024–2026 |
+| T100 | 1996–1998 | LX 470 | 1998–2007 |
+| Land Cruiser | 1996–2011, 2013–2021, 2024–2026 | LX 570 | 2008–2011, 2013–2021 |
 | FJ Cruiser | 2007–2014 | LX 600 | 2022–2026 |
 | | | LX 700h | 2025–2026 |
 
-Version 2.3 adds the later model years of the Sequoia, Tundra, Tacoma, 4Runner and Land Cruiser, plus the FJ Cruiser, GX 460, GX 550, LX 570, LX 600 and LX 700h. See [vehicle coverage](docs/COVERAGE.md) for engines, maintenance schedules, known issues and limits.
+Version 2.4 adds the 1996–2002 4Runner, the 1996–98 T100, and the 1996–97 Land Cruiser and LX 450, and deepens the maintenance schedules and known issues of the older Sequoia, Tundra, Tacoma, 4Runner, GX 470, Land Cruiser and LX 470. Version 2.3 added the later model years of the Sequoia, Tundra, Tacoma, 4Runner and Land Cruiser, plus the FJ Cruiser, GX 460, GX 550, LX 570, LX 600 and LX 700h. See [vehicle coverage](docs/COVERAGE.md) for engines, maintenance schedules, known issues and limits.
 
 On hybrids the app logs service and fuel and reads trouble codes and readiness. It skips automatic trips and air-flow MPG, and it cannot check the traction battery.
 
